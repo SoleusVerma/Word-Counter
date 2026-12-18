@@ -1,70 +1,67 @@
-# Getting Started with Create React App
+# 📝 Word Counter
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and user-friendly **Word Counter** web application built using HTML, CSS, and JavaScript. It helps users analyze text by providing useful statistics such as word count, character count, sentences, paragraphs, and estimated reading time.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+- **Word Count:** Counts the total number of words.
+- **Letter Count:** Counts alphabetic characters.
+- **Number Count:** Counts numeric digits.
+- **Sentence Count:** Counts the total number of sentences.
+- **Paragraph Count:** Counts the total number of paragraphs.
+- **Line Count:** Counts the total number of lines.
+- **Space Count:** Counts whitespace characters.
+- **Special Character Count:** Counts special symbols.
+- **Vowel Count:** Counts vowels (A, E, I, O, U).
+- **Consonant Count:** Counts consonants.
+- **Longest Word:** Finds the longest word in the given text.
+- **Shortest Word:** Finds the shortest word in the given text.
+- **Reading Time:** Estimates how long it takes to read the text.
 
-### `npm start`
+## 🛠️ Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- HTML5
+- CSS3
+- JavaScript
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📂 Project Structure
 
-### `npm test`
+```text
+Word-Counter/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── .gitignore
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+*Note: The file structure may vary depending on your project.*
 
-### `npm run build`
+## 💻 How to Run
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone this repository:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Enter or paste your text to analyze it.
 
-### `npm run eject`
+## 📸 Preview
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Add screenshots of your project here.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🎯 Purpose
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+This project was developed to strengthen my understanding of JavaScript, DOM manipulation, string methods, and regular expressions while building a practical web application.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 👨‍💻 Author
 
-## Learn More
+Developed with ❤️ as a JavaScript learning project.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+⭐ If you find this project useful, consider giving it a star!/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
