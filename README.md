@@ -64,4 +64,6 @@ Developed with ❤️ as a JavaScript learning project.
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+⭐ If you find this project useful, consider giving it a star!/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify) 
+
+More Update Coming Soon........... 
